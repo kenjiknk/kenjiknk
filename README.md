@@ -2,7 +2,7 @@
 
 Hi, I'm Kenji. I'm an embedded software developer intern at [Toradex](https://github.com/toradex), on the Developer Experience team, and I study Software Engineering at PUC-Campinas. Before that I worked with Android at [Motorola](https://github.com/motorolamobilityllc).
 
-I like Linux, old computers and small loud shows. The rest of me lives at **[kenjiknk.dev](https://kenjiknk.dev/)**.
+I like Linux and old computers. The rest of me lives at **[kenjiknk.dev](https://kenjiknk.dev/)**.
 
 <p align="center">
 <a href="https://kenjiknk.dev/projects/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kenjiknk/kenjiknk/main/img/projects-night.png"><img src="https://raw.githubusercontent.com/kenjiknk/kenjiknk/main/img/projects-day.png" width="124" alt="Projects"></picture></a>
