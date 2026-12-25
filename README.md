@@ -4,7 +4,7 @@ Software Engineering student at PUC-Campinas, working on developer experience fo
 
 ### Work
 
-**Embedded Software Developer Intern, Toradex** (August 2026 to now)<br>
+**Embedded Systems Developer Intern, Toradex** (August 2026 to now)<br>
 I maintain the [developer website](https://developer.toradex.com/), writing articles and keeping the product documentation up to date. It covers Toradex's computer modules and carrier boards, and the software that runs on them: Torizon OS, the Linux BSPs and the Yocto Project.
 
 **Android Framework Intern, [Motorola](https://github.com/motorolamobilityllc)** (May 2025 to May 2026)<br>
